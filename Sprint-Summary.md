@@ -23,6 +23,7 @@ I managed to implements features related to location these last two weeks:
 As well as a map overlay showing all the above.
 No main difficulties were encountered, besides running out of time to work my second task, and deciding to produce more code that would implement a feature without thinking about technical debt. This will be fixed by next week.
 
+### Hugo (Jharaxus)
 
-
-
+I first implemented some backend data-structures to represent core concepts of the App.
+Then I connected the app with Firebase to register User-related data in the database. To do that, I decided to split the list of user ids and the actual users' information into two separate objects in the DB to improve the access efficiency. However when doing that I had some issue to retrieve the list of existing ids which I will have to fix during the next sprint.

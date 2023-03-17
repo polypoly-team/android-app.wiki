@@ -1,0 +1,17 @@
+# Welcome to our pretty Sprint Summary!
+## Sprint 1 (02/03 - 17/03)
+### victor (vrooomer)
+During this first sprint I was the _Scrum Master_ and it was quite difficult to make sure that everyone communicates and synchronize the whole team.
+However it turned pretty well and even if not all of the tasks were done, the final work is pretty encouraging :)
+
+Also, I had to create the welcome screen in `WelcomeActivity`, it should have taken me 5h but because it was the first time I worked that much with
+Jetpack Compose (especially testing), it took me 8h.
+My second task was to implement music, it was easier than I thought but a lot of features aren't there (yet, maybe in next sprints?).
+I have a **bug** where the music stops with no reason at random times, I put that in the issues.
+
+To conclude, I'd say that we had some issues with the PR and even if we do them, we never managed to agree on a way of merging them to the main branch. However we now have more experience and it will be an easier task for the next sprint.
+
+~ v:)
+
+
+

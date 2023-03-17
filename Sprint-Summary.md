@@ -1,6 +1,6 @@
 # Welcome to our pretty Sprint Summary!
 ---
-## Sprint 1 (02/03 - 17/03)
+# Sprint 1 (02/03 - 17/03)
 
 ## victor (vrooomer)
 During this first sprint I was the _Scrum Master_ and it was quite difficult to make sure that everyone communicates and synchronize the whole team.

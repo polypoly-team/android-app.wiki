@@ -29,3 +29,12 @@ No main difficulties were encountered, besides running out of time to work my se
 
 I first implemented some backend data-structures to represent core concepts of the App.
 Then I connected the app with Firebase to register User-related data in the database. To do that, I decided to split the list of user ids and the actual users' information into two separate objects in the DB to improve the access efficiency. However when doing that I had some issue to retrieve the list of existing ids which I will have to fix during the next sprint.
+
+## Maxime (Kaz-ookid)
+
+I started the sprint with the easy task of finishing the implementation of the google authentication system to our app. It lays in the `google_auth` branch, waiting to be used for good :)
+Then I implemented the ability to join a group given a code, all wrapped in the `JoinGroupActivity`. This was overall pretty easy and straight-forward, but the feature still relies on some mock functions imitating DB responses, like when checking if a group is existent or not. 
+
+I have had some issues figuring out how to effectively test Toasts values, and ended up finding a solution using Compose to replace Toasts. This solution works well but did make me spend way more than 8 hours on this task. 
+
+I am not worrying about the fact that I spend a lot more time than expected this sprint, because it had a lot to do with catching-up with Jetpack Compose!

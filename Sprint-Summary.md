@@ -40,3 +40,7 @@ I have had some issues figuring out how to effectively test Toasts values, and e
 I am not worrying about the fact that I spend a lot more time than expected this sprint, because it had a lot to do with catching-up with Jetpack Compose!
 
 ## Tamara
+
+## Jad
+
+I implemented a map activity backed by Open Street Maps using osmdroid. I added an overlay for the EPFL campus map on top of it. Both tasks took a bit less time than expected. Overall no major difficulties were encountered this sprint.

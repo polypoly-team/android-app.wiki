@@ -38,3 +38,5 @@ Then I implemented the ability to join a group given a code, all wrapped in the 
 I have had some issues figuring out how to effectively test Toasts values, and ended up finding a solution using Compose to replace Toasts. This solution works well but did make me spend way more than 8 hours on this task. 
 
 I am not worrying about the fact that I spend a lot more time than expected this sprint, because it had a lot to do with catching-up with Jetpack Compose!
+
+## Tamara

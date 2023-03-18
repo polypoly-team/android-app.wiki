@@ -41,6 +41,14 @@ I am not worrying about the fact that I spend a lot more time than expected this
 
 ## Tamara
 
+I implemented the player profile. In his profile, the player can:
+- Change his/her nickname
+- Change his/her bio
+- See his/her trophies won
+- See his/her stats
+
+The only difficulty I encountered was to launch the app at the very beginning, I never managed to run the app on the emulator, it just puts me in a timeout every time when everything was working before the sprint.
+
 ## Jad
 
 I implemented a map activity backed by Open Street Maps using osmdroid. I added an overlay for the EPFL campus map on top of it. Both tasks took a bit less time than expected. Overall no major difficulties were encountered this sprint.

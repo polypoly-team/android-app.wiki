@@ -63,4 +63,5 @@ I improved the player's profile page and made the graphic chart. I had more thin
 - I spent too much time on dealing with some edge cases.
 - I  didn't count the time to write my tests.
 - I'm adding features as I go along.
+
 I think my main difficulty this sprint was dealing with my perfectionism and attention to detail. I need to refocus more afterwards and concentrate on the main features first.

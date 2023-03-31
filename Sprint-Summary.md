@@ -74,8 +74,6 @@ The biggest task was to find a way to "roll back" to the calling activity. For e
 
 I'm very proud that I found a way to do it in a clean and modularized fashion. Now, we only need to call a simple function with no arguments to spawn a row or a column of buttons in any activity :)
 
-~ v:)
-
 ## Maxime (Kaz-ookid)
 During this sprint I added a feature in the `joinGameLobbyActivity `that enables to show the currently joinable and public lobbies in the DB, that are waiting for players to join. The list refreshes every 5 seconds and shows the lobbies name, details, connected players and a button to join them. It was fun searching a way to link the lobbies in the DB to the active list display, and to find a way to create an auto refresh.
 No big issues, tasks took pretty much the time I declared for it :)!
@@ -93,18 +91,8 @@ This all means that:
 
 All in all, no major issues or fallbacks, the merging issues were just a little unfortunate, I tried to review and help my scrumMaster as much as I could :c
 
-## Hugo - Jharaxus (Scrum master)
+## Jad
 
-Regarding my personal tasks, I realized a bit too late that the firebase data hierarchy that I had planned wasn't very efficient neither practical so I improved it. I also completely refactored the `IRemoteStorage` interface to make it more user friendly, while also adding a proper coverage to its implementation `RemoteDB`. Finally, I added the the support of `GameLobby` within the database and efficiently refactored `RemoteDB` at the same time.
+I implemented a heads-up display for the map activity. I learned a lot about Jetpack Compose as I hadn't used it yet. It was challenging to modularize the HUD composables in a useful way. The type of information shown on the HUD is not final as it will eventually change as we get into writing the actual game, but at least the main interface is here.
 
-This sprint went pretty well in terms of work accomplished, but my time split was way too messy as I mostly worked the evening before the sprint's end due to side projects that I focused more on during the rest of the time. This eventuality prevented me from merging the `GameLobby` support in main as I faced an unexpected bug while writing its corresponding tests, but this could have been prevented by handling my time better and having a bigger time frame margin before the sprint deadline. I will try to achieve that in the future by splitting better the time I am spending on my studies vs on my side projects and activities.
-
-Finally, as per my scrum master role, I organized 2 meetings at the beginning of the sprint to prepare its beginning (set in stone everyone's task and prepare for the merge conflict and dependencies that will arise) and clearly define the global design of our application (to avoid doing unnecessary UI work). However I didn't organize a new one during the second sprint's week, judging it non-necessary especially considering the tight schedule everyone had. This was a mistake as it would have been a good opportunity to accelerate everyone's contributions and figure out what parts could already be merged. But as I didn't realize that, this lead us to publish our PRs far too late, which I as the scrum master had to mostly review and try to merge in a hurry to try to get a complete product (for that sprint) and use it for the sprint-end's demo presentation. The schedule far too tight therefore prevented me from being able to have the expected working demo, which then negatively influenced our presentation. I thus realized that it was a need to follow more closely everyone's job for the purpose of the sprint well development, and that merging should be made more regularly to keep conflicts and there risks smaller, as well as be processed by each PR's author (which we only partially did until now).
-
-## Overall team
-
-We implemented almost all the features associated to the tasks we assigned ourselves during this sprint, and this will let us confidently continue implementing our application in the futur.
-
-However we still had some noticeable gaps between the time we expected for some tasks and the actual time they needed, so we will continue improving that aspect in the following sprints.
-
-Finally, some of the expected code coverage couldn’t be added in this sprint due to a lack of time. This issue is actually symptomatic of the lacking time management that we had and which we will definitely seriously improve starting from now as it also prevented us from successfully merging all PRs in the end and from being able to deliver a fine demo.
+That being said, I feel like my contribution this sprint was lacking, I will try to achieve more the next one. I also currently have trouble giving reviews as it's hard for me to think critically of people's code, but I guess this will improve with time.

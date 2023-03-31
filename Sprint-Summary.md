@@ -75,6 +75,6 @@ The biggest task was to find a way to "roll back" to the calling activity. For e
 I'm very proud that I found a way to do it in a clean and modularized fashion. Now, we only need to call a simple function with no arguments to spawn a row or a column of buttons in any activity :)
 
 ## Maxime (Kaz-ookid)
-During this sprint I added a feature in the joinGameLobbyActivity that enables to show the currently joinable and public lobbies in the DB, that are waiting for players to join. The list refreshes every 5 seconds and shows the lobbies name, details, connected players and a button to join them. It was fun searching a way to link the lobbies in the DB to the active list display, and to find a way to create an auto refresh.
+During this sprint I added a feature in the `joinGameLobbyActivity `that enables to show the currently joinable and public lobbies in the DB, that are waiting for players to join. The list refreshes every 5 seconds and shows the lobbies name, details, connected players and a button to join them. It was fun searching a way to link the lobbies in the DB to the active list display, and to find a way to create an auto refresh.
 
 I had to wait until very late to have the required DB support from (from another task), so even tho I managed to finish implementing the activity using DB queries, I could not make the tests in time. I will put this as a task for myself for next sprint.

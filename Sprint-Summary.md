@@ -101,7 +101,7 @@ This sprint went pretty well in terms of work accomplished, but my time split wa
 
 Finally, as per my scrum master role, I organized 2 meetings at the beginning of the sprint to prepare its beginning (set in stone everyone's task and prepare for the merge conflict and dependencies that will arise) and clearly define the global design of our application (to avoid doing unnecessary UI work). However I didn't organize a new one during the second sprint's week, judging it non-necessary especially considering the tight schedule everyone had. This was a mistake as it would have been a good opportunity to accelerate everyone's contributions and figure out what parts could already be merged. But as I didn't realize that, this lead us to publish our PRs far too late, which I as the scrum master had to mostly review and try to merge in a hurry to try to get a complete product (for that sprint) and use it for the sprint-end's demo presentation. The schedule far too tight therefore prevented me from being able to have the expected working demo, which then negatively influenced our presentation. I thus realized that it was a need to follow more closely everyone's job for the purpose of the sprint well development, and that merging should be made more regularly to keep conflicts and there risks smaller, as well as be processed by each PR's author (which we only partially did until now).
 
-##Overall team
+## Overall team
 
 We implemented almost all the features associated to the tasks we assigned ourselves during this sprint, and this will let us confidently continue implementing our application in the futur.
 

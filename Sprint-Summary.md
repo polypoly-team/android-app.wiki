@@ -53,6 +53,7 @@ The only difficulty I encountered was to launch the app at the very beginning, I
 
 I implemented a map activity backed by Open Street Maps using osmdroid. I added an overlay for the EPFL campus map on top of it. Both tasks took a bit less time than expected. Overall no major difficulties were encountered this sprint.
 
+---
 # Sprint 2 (18/03 - 31/03)
 
 ## Tamara

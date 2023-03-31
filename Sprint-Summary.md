@@ -79,3 +79,14 @@ During this sprint I added a feature in the `joinGameLobbyActivity `that enables
 No big issues, tasks took pretty much the time I declared for it :)!
 
 I had to wait until very late to have the required DB support from (from another task), so even tho I managed to finish implementing the activity using DB queries, I could not make the tests in time. I will put this as a task for myself for next sprint.
+
+## Khalil 
+
+I worked on refactoring and merging similar tasks into the MapView Activity. We now do not need to handle current position using 2 different ways (Android API and OSM API), which used to require redundant permission checks and requests. 
+I then worked on implementing the LocalizationRepository and MapInfoView classes which are basically used for the MapActivity to store data used for generating the view.
+This all means that:
+- we now have positions pinned on the map, corresponding to a few known IC buildings,
+- these localizations belong to a Zone, a set of localizations that share the same colour, to be used by the game,
+- We also now can click on a pin, which shows an infoview pop-up window, which can either be closed or used to load a betting screen, in which we are to input a certain amount of money to bet on the price of the building.
+
+All in all, no major issues or fallbacks, the merging issues were just a little unfortunate, I tried to review and help my scrumMaster as much as I could :c

@@ -52,3 +52,15 @@ The only difficulty I encountered was to launch the app at the very beginning, I
 ## Jad
 
 I implemented a map activity backed by Open Street Maps using osmdroid. I added an overlay for the EPFL campus map on top of it. Both tasks took a bit less time than expected. Overall no major difficulties were encountered this sprint.
+
+# Sprint 2
+
+## Tamara
+
+I improved the player's profile page and made the graphic chart. I had more things planned in my sprint, but I noticed that I misjudged the time I needed to do my features and that the graphic chart was added along the way. There are several reasons why I took longer than I estimated:
+- I encountered bugs that were hard to fix on small details and maybe I shouldn't have spent so much time fixing them because the bug didn't drastically change the GUI either.
+- I spent too much time on the aesthetics of small details (like for example so that the drop shadow is centered I designed my own modifier, etc).
+- I spent too much time on dealing with some edge cases.
+- I  didn't count the time to write my tests.
+- I'm adding features as I go along.
+I think my main difficulty this sprint was dealing with my perfectionism and attention to detail. I need to refocus more afterwards and concentrate on the main features first.

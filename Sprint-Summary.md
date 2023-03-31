@@ -53,7 +53,7 @@ The only difficulty I encountered was to launch the app at the very beginning, I
 
 I implemented a map activity backed by Open Street Maps using osmdroid. I added an overlay for the EPFL campus map on top of it. Both tasks took a bit less time than expected. Overall no major difficulties were encountered this sprint.
 
-# Sprint 2
+# Sprint 2 (18/03 - 31/03)
 
 ## Tamara
 
@@ -65,3 +65,10 @@ I improved the player's profile page and made the graphic chart. I had more thin
 - I'm adding features as I go along.
 
 I think my main difficulty this sprint was dealing with my perfectionism and attention to detail. I need to refocus more afterwards and concentrate on the main features first.
+
+## victor (vrooomer)
+During this sprint I improved the overall menu, the user can now easily navigate between all the menu screens, i.e change profile, modify the music as wanted, watching the rules, joining the game.
+
+The biggest task was to find a way to "roll back" to the calling activity. For example, finding a way to return to `WelcomeActivity` thanks to the top bar in `SettingsActivity`. So I tried a lot of different techniques but at the end I just used to wonderful notion of Activity stack, so now instead of launching activities each time, we just pop the given menu activity!
+
+I'm very proud that I found a way to do it in a clean and modularized fashion. Now, we only need to call a simple function with no arguments to spawn a row or a column of buttons in any activity :)

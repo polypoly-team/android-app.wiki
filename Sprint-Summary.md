@@ -115,7 +115,7 @@ However we still had some noticeable gaps between the time we expected for some 
 Finally, some of the expected code coverage couldn’t be added in this sprint due to a lack of time. This issue is actually symptomatic of the lacking time management that we had and which we will definitely seriously improve starting from now as it also prevented us from successfully merging all PRs in the end and from being able to deliver a fine demo.
 
 ---
-# Sprint 3 (18/03 - 31/03)
+# Sprint 3 (19/03 - 21/04)
 
 ## Maxime (Kaz-ookid)
 

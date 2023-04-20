@@ -136,3 +136,4 @@ As a scrumMaster this week, I focused on making sure the previous week's messy m
 
 Once everyone knew what needed to be done, when it needed to be done, everything was smooth sailing on my end. I managed to update the app to show every POI of the game map, as well as some small refactoring here and there as my first task. I then implemented a dice roll action, allowing the playing to roll dice and get assigned 3 locations they can go to. More could have been done, but I was stopped in my tracks in the face of the sheer technical debt of the MapActivity.kt file. 3 issues were therefore opened to allow us to recover from it during the next sprint.
 
+Finally, as the deadlines and the sprint final meeting approached, it was more about problem solving how and when branch merges were to be handled, as well as making sure PRs were getting reviewed in time for the demo.

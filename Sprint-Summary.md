@@ -137,3 +137,14 @@ As a scrumMaster this week, I focused on making sure the previous week's messy m
 Once everyone knew what needed to be done, when it needed to be done, everything was smooth sailing on my end. I managed to update the app to show every POI of the game map, as well as some small refactoring here and there as my first task. I then implemented a dice roll action, allowing the playing to roll dice and get assigned 3 locations they can go to. More could have been done, but I was stopped in my tracks in the face of the sheer technical debt of the MapActivity.kt file. 3 issues were therefore opened to allow us to recover from it during the next sprint.
 
 Finally, as the deadlines and the sprint final meeting approached, it was more about problem solving how and when branch merges were to be handled, as well as making sure PRs were getting reviewed in time for the demo.
+
+## victor (vrooomer)
+
+During this week I had to work with different people in different parts of the code:
+- With **Hugo**, for the DB, at the end he managed to implement a solid DB version so I just had to use his code to properly use the DB
+- With **Tamara**, for the diagram. I created a draft diagram to implement the communication between the players and the game so that we can begin that huge part of the code (network and Game). Tamara then created another version of the diagram which can be found [here](https://lucid.app/lucidchart/9118f492-ee01-451e-bd79-d077ba875713/edit?invitationId=inv_b8f891fe-5a98-4c9c-af7d-710150661d0e&page=0_0#), even if it is still not done, it is that version that we're gonna use and complete.
+- With **Maxime**, for the lobby. Sadly I didn't have enough time for that part of the task so we're gonna continue our collaboration at the next sprint.
+
+So overall I contributed to begin the DB communication diagram and worked on the GameLobby. I didn't finish the activity but I created a draft PR, I still need to pull all the changes that are going to be merged to the main branch.
+
+In my version, one can add and get GameLobbies to/from the DB and the activity shows the players that join it in real time thanks to a listener.

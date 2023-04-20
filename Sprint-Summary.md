@@ -129,3 +129,10 @@ During this sprint, I only could finish one of those task : `implement user auth
 As I lost a lot of time on the first Task, I preferred to make sure that it was well finished and to let the other tasks for a further sprint, since Auth was a big task, needed for most of upcoming tasks. Also, these undone tasks would need some of the upcoming features from various PRs of this sprint, thus I think it is a good idea to start them once all this is merged :)!
 
 In conclusion, I would add that even though a lot of my tasks were dependent of others, communication was well managed and professional.
+
+## Khalil 
+
+As a scrumMaster this week, I focused on making sure the previous week's messy merging resolutions were solved as soon as possible, in order to make sure we could all start from a clean slate. I made sure everyone was aware of their branches and gave a clear status of each task. This took the form of a meeting, following the end of sprint meeting. I then made sure everyone had sufficient tasks, and was are of every dependency related to them.
+
+Once everyone knew what needed to be done, when it needed to be done, everything was smooth sailing on my end. I managed to update the app to show every POI of the game map, as well as some small refactoring here and there as my first task. I then implemented a dice roll action, allowing the playing to roll dice and get assigned 3 locations they can go to. More could have been done, but I was stopped in my tracks in the face of the sheer technical debt of the MapActivity.kt file. 3 issues were therefore opened to allow us to recover from it during the next sprint.
+

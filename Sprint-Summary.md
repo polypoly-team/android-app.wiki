@@ -116,3 +116,14 @@ Finally, some of the expected code coverage couldn’t be added in this sprint d
 
 ---
 # Sprint 3 (18/03 - 31/03)
+
+## Maxime (Kaz-ookid)
+
+My tasks during this sprint were to:
+* `implement user authentication `
+* `finish JoinGameLobby implementation and tests`
+* `create an activity that allos to create a new lobby, and manage settings for it.`
+
+During this sprint, I only could finish one of those task : `implement user authentication `. I managed to implement a good enough way to authenticate, but once the test part came in I figured out that mocking FirebaseAuth & else was not that easy, which I spent a lot of time into. I also figured out that my implementation would no be that good after this sprint, i.e. after some important changes from other PR (#82) that would require this this auth feature to be updated. I thus communicated with Hugo (working of #82, quick responses and very valuable help!) to come to the conclusion that I should rebase my branch onto his so that I could implement my feature nicely already. It went well even tho it added consequent extra time to this task.
+
+As I lost a lot of time on the first Task, I preferred to make sure that it was well finished and to let the other tasks for a further sprint, since Auth was a big task, needed for most of upcoming tasks. Also, these undone tasks would need some of the upcoming features from various PRs of this sprint, thus I think it is a good idea to start them once all this is merged :)!

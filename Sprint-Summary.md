@@ -113,3 +113,6 @@ We implemented almost all the features associated to the tasks we assigned ourse
 However we still had some noticeable gaps between the time we expected for some tasks and the actual time they needed, so we will continue improving that aspect in the following sprints.
 
 Finally, some of the expected code coverage couldn’t be added in this sprint due to a lack of time. This issue is actually symptomatic of the lacking time management that we had and which we will definitely seriously improve starting from now as it also prevented us from successfully merging all PRs in the end and from being able to deliver a fine demo.
+
+---
+# Sprint 3 (18/03 - 31/03)

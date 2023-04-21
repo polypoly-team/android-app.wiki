@@ -165,3 +165,9 @@ Finally, I modularized some utility behaviors needed across several test classes
 This week, with Victor, we put on paper all the mechanisms that constitute the game. I made a diagram for the database inspired by a diagram on paper by Victor, you can find my diagram [here](https://lucid.app/lucidchart/9118f492-ee01-451e-bd79-d077ba875713/edit?invitationId=inv_b8f891fe-5a98-4c9c-af7d-710150661d0e&page=0_0#). 
 
 Then I implemented in the code the classes and functions that constitute the game. In particular, I implemented the possibility to collect a bonus card, to bet on a location, to finish a game, to allow a player to win or lose money, to get the current rank of the players, and many other such features. All these new classes and functions have been put in the `base` package, which I have also refractor. The new classes represent new concepts that I have thought about carefully. 
+
+## Jad
+
+This sprint I worked on a game menu component for the heads-up display of the map activity, that shows the same menu as in the welcome activity. Then I worked on a rankings activity accessible from the welcome activity, that shows a few rankings of the players registered in the database. However I wasn't able to finish it this sprint so this will we brought to the next one.
+
+I also wasn't able to review enough pull requests, as I had trouble finding suggestions to make on the code I'd read from my teammates, I asked some of them for tips on how I could improve on this, and I will focus on it next sprint. 

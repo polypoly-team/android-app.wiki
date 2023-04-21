@@ -158,3 +158,7 @@ Then, I proceeded with removing the FakeRemoteDB that was used until now in the 
 Moreover, when I could, I tried to enhance through refactoring all the code that I had to touch one way or another while I was at it, in order to improve the overall code quality.
 
 Finally, I modularized some utility behaviors needed across several test classes in the form of the `PolyPolyTest` class, which should be helpful in the future both to fix some already existing issues and share key test processes.
+
+## Tamara
+
+This week, with Victor, we put on paper all the mechanisms that constitute the game. I made a diagram for the database inspired by a diagram on paper by Victor, you can find my diagram [here](https://lucid.app/lucidchart/9118f492-ee01-451e-bd79-d077ba875713/edit?invitationId=inv_b8f891fe-5a98-4c9c-af7d-710150661d0e&page=0_0#). Then I implemented in the code the classes and functions that constitute the game. In particular, I implemented the possibility to collect a bonus card, to bet on a location, to finish a game, to allow a player to win or lose money, to get the current rank of the players, and many other such features. All these new classes and functions have been put in the `base` package, which I have also refractor. The new classes represent new concepts that I have thought about carefully. 

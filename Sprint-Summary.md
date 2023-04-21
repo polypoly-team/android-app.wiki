@@ -129,6 +129,7 @@ During this sprint, I only could finish one of those task : `implement user auth
 As I lost a lot of time on the first Task, I preferred to make sure that it was well finished and to let the other tasks for a further sprint, since Auth was a big task, needed for most of upcoming tasks. Also, these undone tasks would need some of the upcoming features from various PRs of this sprint, thus I think it is a good idea to start them once all this is merged :)!
 
 In conclusion, I would add that even though a lot of my tasks were dependent of others, communication was well managed and professional.
+My part could sadly not be merged due to tests passing in local but not in remote. It is a problem Hugo had as well, that needs to be fixed someway. However since I have spent a huge amount of time on this project for this sprint, after many tries I decided to accept not merging my feature yet, better than finding some bad practice solutions in a hurry. :(
 
 ## Khalil 
 

@@ -152,6 +152,9 @@ In my version, one can add and get GameLobbies to/from the DB and the activity s
 ## Hugo (Jharaxus)
 
 During this week, I first took into account the feedbacks I received regarding the bad encapsulation of the IRemoteDB interface and redesigned it completely. Therefore, I turned it into a generic interface that is agnostic of the data it uses (except for the firebase-specific constraints that are checked in the unit tests).
+
 Then, I proceeded with removing the FakeRemoteDB that was used until now in the app to use the real DB instead. This was time-consuming as I also had to refactor the existing calls that did not leverage the properties of futures.
-Finally, when I could I tried to enhance through refactoring all the code that I had to touch one way or another while I was at it in order to improve the overall code quality.
+
+Moreover, when I could I tried to enhance through refactoring all the code that I had to touch one way or another while I was at it in order to improve the overall code quality.
+
 Finally, I modularized some utilities needed across several test classes in the form of the `PolyPolyTest` class, which should be helpful in the future both to fix some existing issues and share key test processes.

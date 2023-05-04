@@ -171,3 +171,8 @@ Then I implemented in the code the classes and functions that constitute the gam
 This sprint I worked on a game menu component for the heads-up display of the map activity, that shows the same menu as in the welcome activity. Then I worked on a rankings activity accessible from the welcome activity, that shows a few rankings of the players registered in the database. However I wasn't able to finish it this sprint so this will we brought to the next one.
 
 I also wasn't able to review enough pull requests, as I had trouble finding suggestions to make on the code I'd read from my teammates, I asked some of them for tips on how I could improve on this, and I will focus on it next sprint. 
+
+---
+# Sprint 3 (19/03 - 21/04)
+
+## Maxime (Kaz-ookid)

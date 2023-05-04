@@ -176,3 +176,11 @@ I also wasn't able to review enough pull requests, as I had trouble finding sugg
 # Sprint 3 (19/03 - 21/04)
 
 ## Maxime (Kaz-ookid)
+
+## Khalil 
+
+During this sprint, my main focus was on refactoring the GameActivity class and linking it to the Game instance. This involved a significant amount of code restructuring and cleaning, as well as improving the overall organization and readability of the class. This step was necessary to ensure a smooth integration of the Game logic into the existing activity.
+
+In addition, I also reworked the GameActivity's UI to provide a more intuitive and user-friendly interface. This involved redesigning the layout, adding new UI elements, and improving the navigation flow within the activity.
+
+Throughout the sprint, I faced some challenges related to managing dependencies between tasks and coordinating with other team members. However, I believe that our communication and collaboration efforts were effective in resolving these issues and ensuring the successful completion of our tasks.

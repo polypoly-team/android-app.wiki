@@ -173,7 +173,7 @@ This sprint I worked on a game menu component for the heads-up display of the ma
 I also wasn't able to review enough pull requests, as I had trouble finding suggestions to make on the code I'd read from my teammates, I asked some of them for tips on how I could improve on this, and I will focus on it next sprint. 
 
 ---
-# Sprint 3 (19/03 - 21/04)
+# Sprint 4 (22/04 - 05/05)
 
 ## Maxime (Kaz-ookid)
 

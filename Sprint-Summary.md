@@ -179,7 +179,7 @@ I also wasn't able to review enough pull requests, as I had trouble finding sugg
 
 This sprint worked really well for me. I have set two tasks that both took pretty much the time I planned for it, and had no issues in any way. I managed to get my PRs done and merged in time. I am thankful for the great reviews I've had that made me get a more robust and clean code.
 
-Entering in details, my first task was to fully finish JoinGameLobbyActivity. This meant linking joining lobbies to an actual lobby, using the real current user logged in and writing some meaningful and useful tests. My second task was to create a menu to create games. This activity is linked to the "create game" button in WelcomeActivity and allows users to chose their game settings, then to create a lobby with these. It also sends them directly in this lobby.
+Entering in details, my first task was to **fully finish** `JoinGameLobbyActivity`. This meant **linking joining lobbies to an actual lobby**, using the **real current user** logged in and writing some **meaningful and useful tests**. My second task was to **create a menu to create games**. This activity is linked to the `create game` button in `WelcomeActivity `and allows users to chose their game settings, then to create a lobby with these. It also sends them directly in this lobby.
 
 ## Khalil 
 

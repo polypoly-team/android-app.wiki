@@ -188,3 +188,15 @@ During this sprint, my main focus was on refactoring the GameActivity class and 
 In addition, I also reworked the GameActivity's UI to provide a more intuitive and user-friendly interface. This involved redesigning the layout, adding new UI elements, and improving the navigation flow within the activity.
 
 Throughout the sprint, I faced some challenges related to managing dependencies between tasks and coordinating with other team members. However, I believe that our communication and collaboration efforts were effective in resolving these issues and ensuring the successful completion of our tasks.
+
+## Tamara
+
+I did 4 PRs in total and merged the PRs from the last sprint. My 4 PRs consist of:
+1. Refractor the packages that were too messy
+2. Add a way to connect "as a guest" without requiring wifi
+3. Add a simplified menu for the guest
+4. Add a possibility to visit the map when you are a guest
+
+As scrum master, I also made 3 meetings during the sprint to coordinate the team.
+
+I did not encounter any particular difficulty.

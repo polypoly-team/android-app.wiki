@@ -218,13 +218,13 @@ This feature took me a lot more time to implement than expected, not because of 
 
 ## Hugo (Jharaxus)
 
-At the beginning of this sprint, I focused on rapidly doing a pr to provide a mock `RemoteDB` that could be used in testing as using the real Firebase database lead to flaky tests.
+At the beginning of this sprint, I focused on rapidly doing a pr to provide a mock `RemoteDB` that could be used in testing, as using the real Firebase database lead to flaky tests.
 
 Then, I progressively created a basic game loop by diving my work into 3 successive pr:
-- I first refactored GameLobbyActivity to wait for enough players connected before launching the game
-- Then I added a circular loader to enhance UI when loading data
-- Finally I implemented the simplest game possible to have a reliable working layer for later, consisting in a button that immediately increases the game turn until the game completes
+- I first refactored `GameLobbyActivity` to wait for enough players connected before launching the game
+- Then, I added a circular loader to enhance UI when loading data
+- Finally, I implemented the simplest game logic possible to have a reliable working layer for later sprints, consisting in a game where the goal is simply to go to the last turn
 
-To do that work, I browse a lot of Android’s documentation to grasp the `ModelView` pattern that they recommend to implement a MVC model and which I used to refactor `GameLobbyActivity` and improve `GameActivity`.
+To do that work, I browsed a lot of Android’s documentation to grasp the `ModelView` pattern that they recommend to implement a MVC model and which I used to refactor `GameLobbyActivity` and improve `GameActivity`.
 
-I also discussed at the beginning of the sprint with Victor regarding the flaws of the existing DB, and made a huge review of his PR to try to get to a final version of the DB interface (which is the reason why the pr became draft after that).
+I also discussed at the beginning of the sprint with Victor regarding the flaws of the existing DB, and made a huge review of his PR in order to fianally get to a final version of the DB interface (which is the reason why the pr became draft after that).

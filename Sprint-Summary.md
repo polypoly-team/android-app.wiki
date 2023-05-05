@@ -215,3 +215,16 @@ I'm very proud of us for this sprint, we worked a lot and had good communication
 This sprint I've done a few refactoring and I implemented a rankings activity to show the rankings of users for different categories.
 
 This feature took me a lot more time to implement than expected, not because of any particular difficulty, but rather because I underestimated how long it takes to write a modular enough activity from scratch, although I also wrote a custom indicator for the tab row of rankings for a neater transition animation, which I could've avoided to meet the expected time.
+
+## Hugo (Jharaxus)
+
+At the beginning of this sprint, I focused on rapidly doing a pr to provide a mock `RemoteDB` that could be used in testing as using the real Firebase database lead to flaky tests.
+
+Then, I progressively created a basic game loop by diving my work into 3 successive pr:
+- I first refactored GameLobbyActivity to wait for enough players connected before launching the game
+- Then I added a circular loader to enhance UI when loading data
+- Finally I implemented the simplest game possible to have a reliable working layer for later, consisting in a button that immediately increases the game turn until the game completes
+
+To do that work, I browse a lot of Android’s documentation to grasp the `ModelView` pattern that they recommend to implement a MVC model and which I used to refactor `GameLobbyActivity` and improve `GameActivity`.
+
+I also discussed at the beginning of the sprint with Victor regarding the flaws of the existing DB, and made a huge review of his PR to try to get to a final version of the DB interface (which is the reason why the pr became draft after that).

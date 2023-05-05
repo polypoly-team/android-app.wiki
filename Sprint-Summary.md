@@ -209,3 +209,9 @@ I finished my dummy `GameLobbyActivity` so that one can enter the `GameActivity`
 Then, I had struggle to find the best way to abstract and encapsulate all the DB usages, I ended up with a solution but we still need to figure out if this is the best way.
 
 I'm very proud of us for this sprint, we worked a lot and had good communication/organization, I'm eager to see the final app! :)
+
+## Jad (jadtl)
+
+This sprint I've done a few refactoring and I implemented a rankings activity to show the rankings of users for different categories.
+
+This feature took me a lot more time to implement than expected, not because of any particular difficulty, but rather because I underestimated how long it takes to write a modular enough activity from scratch, although I also wrote a custom indicator for the tab row of rankings for a neater transition animation, which I could've avoided to meet the expected time.

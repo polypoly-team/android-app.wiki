@@ -200,3 +200,12 @@ I did 4 PRs in total and merged the PRs from the last sprint. My 4 PRs consist o
 As scrum master, I also made 3 meetings during the sprint to coordinate the team.
 
 I did not encounter any particular difficulty.
+
+## victor (vrooomer)
+
+During this sprint, I did two main things:
+I finished my dummy `GameLobbyActivity` so that one can enter the `GameActivity` from the app. I also did some code fixing as the huge merges that happened at the beginning of the sprint overwrote part of my code.
+
+Then, I had struggle to find the best way to abstract and encapsulate all the DB usages, I ended up with a solution but we still need to figure out if this is the best way.
+
+I'm very proud of us for this sprint, we worked a lot and had good communication/organization, I'm eager to see the final app! :)

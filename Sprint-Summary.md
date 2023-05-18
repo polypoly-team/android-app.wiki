@@ -228,3 +228,18 @@ Then, I progressively created a basic game loop by diving my work into 3 success
 To do that work, I browsed a lot of Android’s documentation to grasp the `ModelView` pattern that they recommend to implement a MVC model and which I used to refactor `GameLobbyActivity` and improve `GameActivity`.
 
 I also discussed at the beginning of the sprint with Victor regarding the flaws of the existing DB, and made a huge review of his PR in order to fianally get to a final version of the DB interface (which is the reason why the pr became draft after that).
+
+# Sprint 5 (06/05 - 19/05)
+
+## victor (vrooomer)
+
+During this sprint I had to touch to all the files of the project as I did a lot of refactoring.
+The last sprint I started implementing a better way to interact with the DB thanks to the superclass `StorableObject`. So with that abstraction, I had to adapt `IRemoteStorage` and all its usages in all the code (`RemoteDB`, `MockDB` and a lot of other classes/test files).
+
+After this huge PR, I had the task to link the user to the DB, meaning that when the user signs in, their account is either retrieved from the DB or created (Now `ProfileModifyingActivity` effectively modifies the DB).
+
+I also wanted to implement the ability to listen to a whole group of elements (e.g. all lobbies) in a last small PR, but I have a weird bug with `Future`s so I wasn't to finish that for that sprint :( I'm looking forward for some help to understand that issue.
+
+It's very nice to have a working DB even though it is a bit late for that, I'm eager to see what we'll achieve in the last sprint that is coming :)
+
+~ v:)

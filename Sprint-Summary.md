@@ -248,4 +248,4 @@ It's very nice to have a working DB even though it is a bit late for that, I'm e
 
 During this sprint, I had to add the finishing touches to allow for a working game loop in gameActivity. I made an FSM for the playerstate and implemented it throughout the gameactivity interactions, making sure no illegal states were possible. I was able to finish this task quickly, so I had to pick up another task.
 
-I ended up working on the landlord mode initial building assignments. This step was very smooth as there was nothing to do with maps and I could actually test
+I ended up working on the landlord mode initial building assignments. This step was very smooth as there was nothing to do with maps and weird UI elements that do not fit together for testing. All in all was able to clear both tasks efficiently.

@@ -260,6 +260,9 @@ This sprint worked well for me. I managed to get all my tasks done, even tho one
 
 Overall I am proud of my feature, it looks and works well!
 
+## Jad (jadtl)
+
+During this sprint, I implemented the background location service that polls the player's location in landlord mode and taxes them if they are close to a building that is owned by another player. This required learning about how to request permissions, and how services work. I also worked on a refactor of strings into string resources to facilitate localization, which took me much more time than anticipated. This refactor wasn't as important as other features so I should've given other tasks a higher priority.
 
 ## Overall team (scrum master : Kaz-ookid)
 

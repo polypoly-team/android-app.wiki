@@ -254,3 +254,8 @@ I ended up working on the landlord mode initial building assignments. This step 
 
 During the sprint, I worked on my task about trades. I also gave feedback to the coaches and tried to better understand their expectations.
 
+## Maxime (Kaz-ookid)
+I worked on the game lobby waiting room, where we can see players coming in and out, and where admin can launch the game when ready.
+This sprint worked well for me. I managed to get all my tasks done, even tho one of my task was given to Khalil. Khalil could finish his tasks early so he offered help, and since my first was looking to take more time than planned, I gave him my small task of distributing buildings in Landlord mode. It fit perfectly the worktime he needed to achieve his goals! I did have some issues with some of the new features that got merged while I was working on my branch, so I had to get help from the authors of the changes to get my branch back to work quickly! I could have done this myself, but It would have cost me a lot of extra time. They did fix these very quickly and I feel like this communication and reaction from them was well performed and usefull.
+
+Overall I am proud of my feature, it looks and works well!

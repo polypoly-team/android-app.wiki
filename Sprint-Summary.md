@@ -259,3 +259,8 @@ I worked on the game lobby waiting room, where we can see players coming in and 
 This sprint worked well for me. I managed to get all my tasks done, even tho one of my task was given to Khalil. Khalil could finish his tasks early so he offered help, and since my first was looking to take more time than planned, I gave him my small task of distributing buildings in Landlord mode. It fit perfectly the worktime he needed to achieve his goals! I did have some issues with some of the new features that got merged while I was working on my branch, so I had to get help from the authors of the changes to get my branch back to work quickly! I could have done this myself, but It would have cost me a lot of extra time. They did fix these very quickly and I feel like this communication and reaction from them was well performed and usefull.
 
 Overall I am proud of my feature, it looks and works well!
+
+
+## Overall team (scrum master : Kaz-ookid)
+
+Overall, we did get a lot of work done towards a playable and enjoyable game. We managed to get all disruptive tasks nearly done, but some PR have been worked on way too late and thus could not be reviewed nor merged. This sprint was  a mix between well timed and performed PRs, and messy PR that were done in a rush. Most of the late PRs are due to personal issues, such as health and overload of work. This may have not been the best sprint to have these problems, as it was a decisive sprint to get a nice and working game to demo, plus we had some disruptive tasks to get done fast. But nontheless, the team worked well and communication within the sprint was quick, clear and usefull.

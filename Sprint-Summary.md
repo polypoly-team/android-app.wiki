@@ -292,3 +292,20 @@ First I fixed some bugs where the user could reroll the dice infinitely. Then I 
 I then took on the task of updating the map markers appropriately, depending on whether they were owned or their level.
 
 Finally, I added labels to the “going to” and “current location”.
+
+## victor (vrooomer)
+This next sprint was tough! We needed to add our last features and make sure that everything works together, having only one week forced us to work
+even harder.
+
+However we managed to finish what we wanted, my contribution was to implement an end screen (as the name says, when the game ends) with a ranking
+of the players. From this view you will be able to return to the menu (`Welcome Activity`). Also, when the game ends, the user's stats are updated
+so now our `RankingsActivity` will display valid information :)
+
+I had some trouble with my tests though, there were some time outs that I tried to fix but I couldn't fix it so I had to comment the tests sadly,
+hopefully they only were UI tests that I managed to manually test in the app (and it works, yay!)
+
+This has been a long and very instructive journey, thanks for everything polypoly team!!
+
+~ v:)
+
+~ v:)

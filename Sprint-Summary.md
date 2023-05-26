@@ -307,3 +307,15 @@ hopefully they only were UI tests that I managed to manually test in the app (an
 This has been a long and very instructive journey, thanks for everything polypoly team!!
 
 ~ v:)
+
+## Maxime (kaz-ookid)
+
+This sprint I worked on plenty little features:
+- fill in the rules and missing icons 
+- disable rounds duration and round number parameters when in Last standing game mode
+- add milestone reward gain (earn money by walking
+- implement a globalized transaction 
+
+Everything went well. Most of my work was done in time, and communication with the team helped a lot with finishing the remaining details for our app to be finnaly done. It was really condensed, but I am proud of the work I have done. But the end of the sprint was a rush, I had some obligations on friday that made me finish my very last PR late. It was a real mess and I am ashamed to finish this nicely done sprint in such a bad way. But in the end, our app is finished and beautifull!
+
+This semester has been full of twists and turns and learning. Even if all the sprints weren't perfect, I'm proud of myself and my team. The fact that we had major concerns about our way of managing the scrum and MVP methods allowed me to learn from my mistakes and finally understand exactly what is at stake in a good organization from the start.

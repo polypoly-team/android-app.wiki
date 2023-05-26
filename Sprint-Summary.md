@@ -319,3 +319,7 @@ This sprint I worked on plenty little features:
 Everything went well. Most of my work was done in time, and communication with the team helped a lot with finishing the remaining details for our app to be finnaly done. It was really condensed, but I am proud of the work I have done. But the end of the sprint was a rush, I had some obligations on friday that made me finish my very last PR late. It was a real mess and I am ashamed to finish this nicely done sprint in such a bad way. But in the end, our app is finished and beautifull!
 
 This semester has been full of twists and turns and learning. Even if all the sprints weren't perfect, I'm proud of myself and my team. The fact that we had major concerns about our way of managing the scrum and MVP methods allowed me to learn from my mistakes and finally understand exactly what is at stake in a good organization from the start.
+
+## Tamara
+
+I merged my PR from last week and it took me a really long time haha, there were a lot of problems from old PR that I fixed by recoding some parts. I also did refractoring and add comments, and just these two tasks took me much more than 8 hours so I stopped there.

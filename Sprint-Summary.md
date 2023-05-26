@@ -322,4 +322,4 @@ This semester has been full of twists and turns and learning. Even if all the sp
 
 ## Tamara
 
-I merged my PR from last week and it took me a really long time haha, there were a lot of problems from old PR that I fixed by recoding some parts. I also did refractoring and add comments, and just these two tasks took me much more than 8 hours so I stopped there.
+I merged my PR from last week and it took me a really long time haha, there were a lot of problems from old PR that I fixed by recoding some parts. I also did refractoring and add comments, and just these tasks took me much more than 8 hours so I stopped there.

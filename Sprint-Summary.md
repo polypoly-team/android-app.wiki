@@ -307,5 +307,3 @@ hopefully they only were UI tests that I managed to manually test in the app (an
 This has been a long and very instructive journey, thanks for everything polypoly team!!
 
 ~ v:)
-
-~ v:)

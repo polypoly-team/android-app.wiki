@@ -323,3 +323,17 @@ This semester has been full of twists and turns and learning. Even if all the sp
 ## Tamara
 
 I merged my PR from last week and it took me a really long time haha, there were a lot of problems from old PR that I fixed by recoding some parts. I also did refractoring and add comments, and just these tasks took me much more than 8 hours so I stopped there.
+
+## Hugo (Jharaxus)
+
+I first added the biggest missing feature to have an interesting game loop which was bidding for buildings and giving them at the end of the turn, and I enhanced the UI by adding two notifications for a successful bid and the end of a turn as well.
+
+Then, we figured out that there was a pretty serious bug that completely crashed the App when a Game with buildings owned by some player was pushed to the DB, so I tried to fix that as fast as possible to unlock everyone that relied on this feature for the one they were developing.
+
+When this was done, I found out another pretty annoying bug that prevented the map overlays from updating once created, therefore preventing us from drawing indicators for buildings owned or for their level once the game was running, so I fixed it as well.
+
+Finally, we were still missing a way to lose the game so I added the tax mechanism that occurs when you interact with (through trying to bid on) a building that already belongs to another player. While at it, I also added every turn for each player a random update of one building they own, the goal being to make the game more interesting through that, as well as making visible the custom indicators added by Khalil to show each building's level.
+
+Additionally, following the deep review that I made for Maxime's pr regarding the `Transaction` concept, I discussed in more details with him regarding how to best integrate it with what was existing and was planned on being added, which then helped me quickly implement the tax mechanism as the logic was modular enough for that.
+
+On a side node, as by the end of the sprint cirrus' long tests duration prevented us from merging separately each of Maxime's, Victor's and mine's works because of a lack of time, we merged everything on my branch which we then submitted in a pr after the first release (done before 23h59) as explained on discord, but the work in it is the sum of our three works and not mine only.

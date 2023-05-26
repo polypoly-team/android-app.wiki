@@ -282,3 +282,13 @@ Overall, we did get a lot of work done towards a playable and enjoyable game. We
 This sprint I cleaned up the game UI and added the missing UI game and player information, and I fixed some bugs I found along the way.
 
 As a scrum master, this sprint planning went smooth although it was not possible to assign all the tasks in our backlog to build a reasonable roadmap time-wise, so we sticked to the most important tasks and left the other ones as optional if we have some more time.
+
+## Kha (AmLibra)
+
+This print I took on a few tasks in order to get the finishing touches to the game done. 
+
+First I fixed some bugs where the user could reroll the dice infinitely. Then I reworked the dice roll UI in order to better integrate it to the rest of the app.
+
+I then took on the task of updating the map markers appropriately, depending on whether they were owned or their level.
+
+Finally, I added labels to the “going to” and “current location”.

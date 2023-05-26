@@ -274,3 +274,11 @@ Finally, I gave a hand in Maxime's pr when he had troubles with some of his test
 ## Overall team (scrum master : Kaz-ookid)
 
 Overall, we did get a lot of work done towards a playable and enjoyable game. We managed to get all disruptive tasks nearly done, but some PR have been worked on way too late and thus could not be reviewed nor merged. This sprint was  a mix between well timed and performed PRs, and messy PR that were done in a rush. Most of the late PRs are due to personal issues, such as health and overload of work. This may have not been the best sprint to have these problems, as it was a decisive sprint to get a nice and working game to demo, plus we had some disruptive tasks to get done fast. But nontheless, the team worked well and communication within the sprint was quick, clear and useful.
+
+# Sprint 6 (20/05 - 26/05)
+
+## Jad (jadtl)
+
+This sprint I cleaned up the game UI and added the missing UI game and player information, and I fixed some bugs I found along the way.
+
+As a scrum master, this sprint planning went smooth although it was not possible to assign all the tasks in our backlog to build a reasonable roadmap time-wise, so we sticked to the most important tasks and left the other ones as optional if we have some more time.
